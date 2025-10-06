@@ -1,0 +1,11 @@
+var name ="Anosha";
+var num ="1234567";
+name = "sumera";
+console.log(num);
+console.log(name);
+name ="afsha";
+console.log(name);
+var name ="Taqwa";
+var num ="123";
+console.log(num);
+console.log(name);
